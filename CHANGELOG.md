@@ -6,6 +6,7 @@ Changes that matter to people who use Oxy, newest first. The format follows [Kee
 
 ### Changed
 
+- Oxy needs Blood 0.0.25. In an app that you already have, change `toolchain` in `workspace.blood` to "0.0.25".
 - On Windows, Oxy finds the WebView2 runtime with its own code, and no longer with a compiled file from Microsoft. That makes Oxy 11 MB smaller to download. The variables `WEBVIEW2_BROWSER_EXECUTABLE_FOLDER` and `WEBVIEW2_USER_DATA_FOLDER`, which that file read, do nothing in an Oxy app now. `WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS` still works.
 
 ### Fixed
